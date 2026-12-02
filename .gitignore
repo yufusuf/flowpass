@@ -1,0 +1,18 @@
+build/
+__pycache__/
+# Datasets are downloaded, not shipped (repro/README.md).
+models/data/CSTNET-TLS-1.3
+models/data/CSTNET-20
+models/data/sugar
+models/data/mawi/*.pcap.gz
+models/data/mawi/*.json
+
+# results/: only the model and system-test results are shipped; the numbers are
+# in README.md. Model files (XGBoost JSON, Arm blobs), figures and the Arm
+# benchmark logs stay local; level A rebuilds the models.
+results/*
+!results/model/
+!results/system/
+results/model/**/gbdt_*.json
+results/model/**/*.npz
+results/model/table1_*/tls/

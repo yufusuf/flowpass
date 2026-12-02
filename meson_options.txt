@@ -1,0 +1,10 @@
+option('build_arm',
+    type        : 'boolean',
+    value       : true,
+    description : 'Build the Arm-side DOCA Eth RXQ/TXQ datapath. Configure and compile this natively on the BlueField-3 Arm; off by default since the x86 host build has nothing to do with it.')
+
+
+option('build_gbdt',
+    type        : 'boolean',
+    value       : true,
+    description : 'Build the vector-leaf GBDT runtime and its verify/latency bench (arm/gbdt.c, arm/gbdt_bench.c). Needs only pthreads and libm, so unlike build_arm it also builds on the x86 host -- useful for checking a blob against XGBoost before it reaches a BlueField.')

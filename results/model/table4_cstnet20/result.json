@@ -1,0 +1,94 @@
+{
+  "dataset": {
+    "path": "models/data/CSTNET-20",
+    "type": "pcaps",
+    "k": 5,
+    "features": "sidechannel",
+    "split_seed": "Nepco split (seed 8)",
+    "limit_per_class": null,
+    "classes": [
+      "163.com",
+      "51.la",
+      "51cto.com",
+      "acm.org",
+      "adobe.com",
+      "alibaba.com",
+      "alicdn.com",
+      "alipay.com",
+      "amap.com",
+      "amazonaws.com",
+      "ampproject.org",
+      "apple.com",
+      "arxiv.org",
+      "asus.com",
+      "atlassian.net",
+      "azureedge.net",
+      "baidu.com",
+      "bilibili.com",
+      "biligame.com",
+      "booking.com"
+    ],
+    "split_sizes": {
+      "train": 6356,
+      "valid": 795,
+      "test": 794
+    },
+    "split_unit": "flow"
+  },
+  "models": [
+    {
+      "tag": "len_stats_k5_d6_lr0.2_t286",
+      "family": "len_stats",
+      "k": 5,
+      "depth": 6,
+      "lr": 0.2,
+      "rounds": 286,
+      "trees": 286,
+      "strategy": "multi_output_tree",
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "multi_strategy": "multi_output_tree",
+        "eval_metric": "mlogloss",
+        "tree_method": "hist",
+        "device": "cuda",
+        "max_depth": 6,
+        "eta": 0.2,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 2.0,
+        "reg_lambda": 1.0,
+        "seed": 0,
+        "nthread": 8
+      },
+      "model": "results/model/table4_cstnet20/gbdt_len_stats_k5_d6_lr0.2_t286.json",
+      "valid": {
+        "n": 795,
+        "accuracy": 0.9056603773584906,
+        "macro_f1": 0.9067005718466147,
+        "weighted_f1": 0.9074749599917765
+      },
+      "cost": {
+        "n_trees": 286,
+        "n_nodes": 26480,
+        "n_leaves": 13383,
+        "max_nodes_per_tree": 127,
+        "vector_leaf": true,
+        "floats_per_leaf": 20,
+        "est_model_mb": 1.17,
+        "frac_of_bf3_llc": 0.073
+      },
+      "fit_seconds": 2.3497636450920254,
+      "rounds_cap": null,
+      "trained_rounds": 336,
+      "prefix_verified_rows": 795,
+      "reload_verified_rows": 128,
+      "test": {
+        "n": 794,
+        "accuracy": 0.9080604534005038,
+        "macro_f1": 0.9045471911868308,
+        "weighted_f1": 0.9082779133170793
+      }
+    }
+  ]
+}

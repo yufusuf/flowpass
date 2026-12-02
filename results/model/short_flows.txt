@@ -1,0 +1,47 @@
+Extracting first 12 raw packets from 46372 captures (120 classes)
+  extracted 2000/46372
+  extracted 4000/46372
+  extracted 6000/46372
+  extracted 8000/46372
+  extracted 10000/46372
+  extracted 12000/46372
+  extracted 14000/46372
+  extracted 16000/46372
+  extracted 18000/46372
+  extracted 20000/46372
+  extracted 22000/46372
+  extracted 24000/46372
+  extracted 26000/46372
+  extracted 28000/46372
+  extracted 30000/46372
+  extracted 32000/46372
+  extracted 34000/46372
+  extracted 36000/46372
+  extracted 38000/46372
+  extracted 40000/46372
+  extracted 42000/46372
+  extracted 44000/46372
+  extracted 46000/46372
+  extracted 46372/46372
+
+gbdt_len_stats_k12_d6_lr0.2_t300.json: 4688 test flows, 124 shorter than 12 packets (2.6%)
+  short   124 flows   accuracy 83.9   macro-F1 74.0
+  full   4564 flows   accuracy 87.1   macro-F1 84.6
+  all    4688 flows   accuracy 87.0   macro-F1 84.5
+accuracy by packet count:
+  10 packets:    55 flows, accuracy 81.8
+  11 packets:    69 flows, accuracy 85.5
+
+masked prefixes: the 4564 full test flows, packets after the first n set to zero
+  first  1 packets: accuracy 2.5   macro-F1 1.0
+  first  2 packets: accuracy 6.9   macro-F1 4.5
+  first  3 packets: accuracy 11.3   macro-F1 9.5
+  first  4 packets: accuracy 30.4   macro-F1 26.7
+  first  5 packets: accuracy 40.9   macro-F1 37.3
+  first  6 packets: accuracy 51.6   macro-F1 47.7
+  first  7 packets: accuracy 57.2   macro-F1 54.1
+  first  8 packets: accuracy 65.0   macro-F1 62.3
+  first  9 packets: accuracy 72.3   macro-F1 69.8
+  first 10 packets: accuracy 79.0   macro-F1 76.4
+  first 11 packets: accuracy 84.6   macro-F1 81.9
+  first 12 packets: accuracy 87.1   macro-F1 84.6

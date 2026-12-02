@@ -1,0 +1,12 @@
+traffic:
+  src_ip: "10.10.10.20"
+  dst_ip: "10.10.10.10"
+  dst_port: 80
+  gateway: "10.10.10.10"
+  src_mac: "d8:94:24:58:40:14"
+  dst_mac: "d8:94:24:58:17:6e"
+
+infra:
+  trex_server: "10.0.1.116"
+  p4rt_addr: "192.168.100.2:9559"
+  ethtool_iface: "enp1s0f0np0"

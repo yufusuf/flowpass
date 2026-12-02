@@ -1,0 +1,97 @@
+{
+  "features": "lengths_headers",
+  "k": 5,
+  "depth": 6,
+  "trees": [
+    50,
+    100,
+    200,
+    300
+  ],
+  "results": [
+    {
+      "dataset": "tls",
+      "mode": "balanced",
+      "split": 0,
+      "model": "len_stats_headers_k5_d6_lr0.2_t311",
+      "trees": 311,
+      "sizes": {
+        "train": 6910,
+        "valid": 3455,
+        "test": 11542
+      },
+      "test_flows_in_train_or_val": 0,
+      "valid_macro_f1": 0.7658385554697258,
+      "test_macro_f1": 0.7598990194025189,
+      "test_accuracy": 0.781753595564027,
+      "gain_share": {
+        "length_stats": 0.2558805146817885,
+        "ip_tos": 0.02674757763883182,
+        "ip_id": 0.028921564897352273,
+        "ip_flags": 0.023224017816501658,
+        "ip_ttl": 0.19125400027132508,
+        "tcp_seq": 0.016887493004597458,
+        "tcp_ack": 0.018646860220277575,
+        "tcp_doff": 0.030096238998450826,
+        "tcp_flags": 0.012825576612282634,
+        "tcp_window": 0.3955161558585922
+      }
+    },
+    {
+      "dataset": "tls",
+      "mode": "balanced",
+      "split": 1,
+      "model": "len_stats_headers_k5_d6_lr0.2_t434",
+      "trees": 434,
+      "sizes": {
+        "train": 6910,
+        "valid": 3455,
+        "test": 11542
+      },
+      "test_flows_in_train_or_val": 0,
+      "valid_macro_f1": 0.7653403645234339,
+      "test_macro_f1": 0.7646940063563125,
+      "test_accuracy": 0.7847859989603189,
+      "gain_share": {
+        "length_stats": 0.2665602271301025,
+        "ip_tos": 0.02803257540917309,
+        "ip_id": 0.03287043289422078,
+        "ip_flags": 0.023537507583237367,
+        "ip_ttl": 0.18689542013518562,
+        "tcp_seq": 0.017709233935684996,
+        "tcp_ack": 0.017182289126682713,
+        "tcp_doff": 0.03135881072147502,
+        "tcp_flags": 0.008403105803089152,
+        "tcp_window": 0.38745039726114877
+      }
+    },
+    {
+      "dataset": "tls",
+      "mode": "balanced",
+      "split": 2,
+      "model": "len_stats_headers_k5_d6_lr0.2_t295",
+      "trees": 295,
+      "sizes": {
+        "train": 6910,
+        "valid": 3455,
+        "test": 11542
+      },
+      "test_flows_in_train_or_val": 0,
+      "valid_macro_f1": 0.7564965928863117,
+      "test_macro_f1": 0.7520408282381797,
+      "test_accuracy": 0.7763819095477387,
+      "gain_share": {
+        "length_stats": 0.2563520288872682,
+        "ip_tos": 0.030164265435886514,
+        "ip_id": 0.025826951974021364,
+        "ip_flags": 0.024658458390181808,
+        "ip_ttl": 0.19371207354466988,
+        "tcp_seq": 0.017271733144920923,
+        "tcp_ack": 0.016619281245818147,
+        "tcp_doff": 0.03516854020694526,
+        "tcp_flags": 0.00835110509444407,
+        "tcp_window": 0.39187556207584384
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Interleave long flows so packets remain after inference and rule completion.
+lanes: 1024
+classes:
+  - {name: long_tcp, weight: 1, packets: 128, pkt_size: 512}

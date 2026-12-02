@@ -1,0 +1,34 @@
+EXTRACT first 5 packets of 42637 flow pcaps
+tls: 120 classes, 11542 test flows (0 shorter than k)
+TRAIN multi_output_tree len_stats k=5 depth=6 LR=0.2 until convergence (patience=50)
+[0]	valid-mlogloss:4.23655
+[100]	valid-mlogloss:1.48131
+[200]	valid-mlogloss:1.39014
+[300]	valid-mlogloss:1.36797
+[379]	valid-mlogloss:1.36934
+  len_stats_k5_d6_lr0.2_t330: validation F1 68.441%
+tls balanced split0: len_stats_k5_d6_lr0.2_t330  test macro-F1 67.7%  accuracy 69.0%  train 6910  leaked 0
+TRAIN multi_output_tree len_stats k=5 depth=6 LR=0.2 until convergence (patience=50)
+[0]	valid-mlogloss:4.23204
+[100]	valid-mlogloss:1.47344
+[200]	valid-mlogloss:1.38763
+[300]	valid-mlogloss:1.37207
+[349]	valid-mlogloss:1.37338
+  len_stats_k5_d6_lr0.2_t300: validation F1 67.508%
+tls balanced split1: len_stats_k5_d6_lr0.2_t300  test macro-F1 67.1%  accuracy 68.2%  train 6910  leaked 0
+TRAIN multi_output_tree len_stats k=5 depth=6 LR=0.2 until convergence (patience=50)
+[0]	valid-mlogloss:4.19293
+[100]	valid-mlogloss:1.47435
+[200]	valid-mlogloss:1.39039
+[300]	valid-mlogloss:1.37673
+[392]	valid-mlogloss:1.38024
+  len_stats_k5_d6_lr0.2_t343: validation F1 67.901%
+tls balanced split2: len_stats_k5_d6_lr0.2_t343  test macro-F1 66.9%  accuracy 68.5%  train 6910  leaked 0
+lengths trees on SUGAR flow-level splits: first 5 packets, depth 6, until convergence (patience 50). Mean ± std over the 3 published splits; shared test set.
+
+| Dataset | Training | Train flows (mean) | Trees (mean) | Test flows | Test macro-F1 | Test accuracy |
+|---|---|---:|---:|---:|---:|---:|
+| tls | balanced | 6910 | 324 | 11542 | 67.2 ± 0.3 | 68.6 ± 0.3 |
+
+Test flows whose pcap also appears in a training or validation set: 0 (summed over runs).
+COMPLETE results/model/table1_lengths_k5

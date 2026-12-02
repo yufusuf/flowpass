@@ -1,0 +1,19 @@
+# TRex config — single-port TX only.
+# Port 1 is a dummy (TRex requires even port count).
+# Copy to /etc/trex_cfg.yaml on Host B (10.0.1.207).
+
+- port_limit: 2
+  version: 2
+  interfaces: ["enp1s0f0np0", "dummy"]
+  port_bandwidth_gb: 200
+  port_info:
+    - ip: 10.10.10.20
+      default_gw: 10.10.10.10
+    - ip: 10.10.10.21
+      default_gw: 10.10.10.10
+  platform:
+    master_thread_id: 0
+    latency_thread_id: 1
+    dual_if:
+      - socket: 0
+        threads: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]

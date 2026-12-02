@@ -1,0 +1,32 @@
+Extracting first 4 raw packets from 46372 captures (120 classes)
+  extracted 2000/46372
+  extracted 4000/46372
+  extracted 6000/46372
+  extracted 8000/46372
+  extracted 10000/46372
+  extracted 12000/46372
+  extracted 14000/46372
+  extracted 16000/46372
+  extracted 18000/46372
+  extracted 20000/46372
+  extracted 22000/46372
+  extracted 24000/46372
+  extracted 26000/46372
+  extracted 28000/46372
+  extracted 30000/46372
+  extracted 32000/46372
+  extracted 34000/46372
+  extracted 36000/46372
+  extracted 38000/46372
+  extracted 40000/46372
+  extracted 42000/46372
+  extracted 44000/46372
+  extracted 46000/46372
+  extracted 46372/46372
+TRAIN multi_output_tree len_stats k=4 depth=6 LR=0.2 rounds=300
+[0]	valid-mlogloss:4.19931
+[100]	valid-mlogloss:1.26108
+[200]	valid-mlogloss:1.20710
+[299]	valid-mlogloss:1.19265
+  len_stats_k4_d6_lr0.2_t300: validation F1 66.513%
+COMPLETE: 1 models. Results: results/model/ksweep/k4/result.json

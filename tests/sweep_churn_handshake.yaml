@@ -1,0 +1,14 @@
+sweep:
+  profile: backbone
+  mode: stl
+  duration: 30
+  warmup: 5
+  cooldown: 10  
+  params:
+    nfps: [200000, 250000, 300000, 350000, 400000, 450000]
+  fixed:
+    workload: churn_handshake_workload.yaml
+    tx-cores: 24 
+    rate: "1"
+    latency-pps: 0
+    poll-interval: 1

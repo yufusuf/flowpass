@@ -1,0 +1,9 @@
+# Python 3.11. Versions used for the paper's runs.
+xgboost==3.2.0
+scikit-learn==1.9.0
+numpy==2.4.4
+scapy==2.7.0
+matplotlib==3.10.9
+pyyaml==6.0.3
+# Level C only: TRex v3.08 client library, from the TRex install, e.g.
+#   export PYTHONPATH=/opt/v3.08/automation/trex_control_plane/interactive

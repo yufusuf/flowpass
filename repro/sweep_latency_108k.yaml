@@ -1,0 +1,16 @@
+# The 108k step of tests/sweep_latency_handshake.yaml on its own, for repeated
+# runs (repro/README.md): MAWI-shaped flows with a handshake, ~199 Gbps.
+sweep:
+  profile: backbone
+  mode: stl
+  duration: 20
+  warmup: 5
+  cooldown: 10
+  params:
+    nfps: [108000]
+  fixed:
+    workload: tls_handshake_workload.yaml
+    tx-cores: 24
+    rate: "1"
+    latency-pps: 0
+    poll-interval: 1

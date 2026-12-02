@@ -1,0 +1,31 @@
+Extracting first 12 raw packets from 46372 captures (120 classes)
+  extracted 2000/46372
+  extracted 4000/46372
+  extracted 6000/46372
+  extracted 8000/46372
+  extracted 10000/46372
+  extracted 12000/46372
+  extracted 14000/46372
+  extracted 16000/46372
+  extracted 18000/46372
+  extracted 20000/46372
+  extracted 22000/46372
+  extracted 24000/46372
+  extracted 26000/46372
+  extracted 28000/46372
+  extracted 30000/46372
+  extracted 32000/46372
+  extracted 34000/46372
+  extracted 36000/46372
+  extracted 38000/46372
+  extracted 40000/46372
+  extracted 42000/46372
+  extracted 44000/46372
+  extracted 46000/46372
+  extracted 46372/46372
+TRAIN one_output_per_tree len_stats k=12 depth=6 LR=0.2 rounds=198
+[0]	valid-mlogloss:2.67694
+[100]	valid-mlogloss:0.54585
+[197]	valid-mlogloss:0.53036
+  scalar_len_stats_k12_d6_lr0.2_r198: validation F1 84.959%
+COMPLETE: 1 models. Results: results/model/per_class/result.json

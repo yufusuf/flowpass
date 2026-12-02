@@ -1,0 +1,17 @@
+# Stress test with one offload thread instead of two (paper: "A single offload
+# thread already falls behind at 250k"). Same workload and step length as
+# tests/sweep_churn_handshake.yaml, one load point.
+sweep:
+  profile: backbone
+  mode: stl
+  duration: 30
+  warmup: 5
+  cooldown: 10
+  params:
+    nfps: [250000]
+  fixed:
+    workload: churn_handshake_workload.yaml
+    tx-cores: 24
+    rate: "1"
+    latency-pps: 0
+    poll-interval: 1

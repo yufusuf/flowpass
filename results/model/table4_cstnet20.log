@@ -1,0 +1,14 @@
+Nepco split: train 6356, valid 795, test 794
+Extracting first 5 raw packets from 7945 captures (20 classes)
+  extracted 2000/7945
+  extracted 4000/7945
+  extracted 6000/7945
+  extracted 7945/7945
+TRAIN multi_output_tree len_stats k=5 depth=6 LR=0.2 until convergence (patience=50)
+[0]	valid-mlogloss:2.26938
+[100]	valid-mlogloss:0.32955
+[200]	valid-mlogloss:0.32092
+[300]	valid-mlogloss:0.31960
+[335]	valid-mlogloss:0.31989
+  len_stats_k5_d6_lr0.2_t286: validation F1 90.670%
+COMPLETE: 1 models. Results: results/model/table4_cstnet20/result.json

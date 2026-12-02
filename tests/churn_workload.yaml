@@ -1,0 +1,9 @@
+lanes: 96  # concurrent flows per class, over all TX cores: 4 per stream on 24 cores
+classes:
+  - name: k12_a
+    weight: 25
+    c2s: &c2s {packets: 6, ip_len: {51: 68.8, 127: 12.8, 306: 5.76, 586: 8.84, 922: 0.708, 1354: 0.846, 1488: 2.32}}
+    s2c: &s2c {packets: 6, ip_len: {53: 57.9, 133: 2.22, 298: 4.92, 581: 2.37, 970: 8.51, 1317: 2.36, 1495: 21.7}}
+  - {name: k12_b, weight: 25, c2s: *c2s, s2c: *s2c}
+  - {name: k12_c, weight: 25, c2s: *c2s, s2c: *s2c}
+  - {name: k12_d, weight: 25, c2s: *c2s, s2c: *s2c}
